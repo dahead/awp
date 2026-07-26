@@ -3,3 +3,7 @@
 /backup/main.go.bak
 /backup/Todo.md
 /backup/Todotxtorg-Imports.txt
+
+.idea/
+.vscode/
+/awp
